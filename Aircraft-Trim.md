@@ -1,0 +1,1 @@
+Pitch trim changes: https://aviation.stackexchange.com/questions/46999/what-exactly-is-trim
