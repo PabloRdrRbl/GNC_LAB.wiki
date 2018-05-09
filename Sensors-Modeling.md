@@ -10,6 +10,8 @@ Adding an INS to an aircraft.
 
 http://wiki.flightgear.org/Inertial_Navigation_System
 
+Sensor drift https://forum.flightgear.org/viewtopic.php?f=36&t=21889
+
 ## Global Navigation Satellite System (GNSS)
 
 GPS internals.
