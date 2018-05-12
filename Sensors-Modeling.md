@@ -21,9 +21,6 @@ Additional resources:
 - State Vector used by the simulator: (http://jsbsim.sourceforge.net/JSBSim/classJSBSim_1_1FGPropagate.html).
 - Space Shuttle Navigation (http://wiki.flightgear.org/Space_Shuttle_Navigation#GP3S).
 
-
-https://diydrones.com/forum/topics/using-flight-gear-to-test?commentId=705844%3AComment%3A116934
-
 ## Inertial Navigation System (INS) / Inertial Measurement Unit (IMU)
 
 Additional resources:
@@ -42,6 +39,9 @@ Additional resources:
 - (https://sourceforge.net/p/jsbsim/mailman/message/34665681/).
 
 ## Similar Simulations
+
+Additional resources:
+- Using flight gear to test autopilot algorithm: (https://diydrones.com/forum/topics/using-flight-gear-to-test?commentId=705844%3AComment%3A116934).
 
 ### Paparazzi
 
