@@ -32,3 +32,5 @@ Similar Simulations
 Paparazzi: https://wiki.paparazziuav.org/wiki/NPS
 
 Paparazzi sensor parameters: https://github.com/paparazzi/paparazzi/blob/master/conf/simulator/nps/nps_sensors_params_default.h
+
+Sensor implementation: https://github.com/paparazzi/paparazzi/tree/3bf4b8731df2d4e4cc1f86e06cf707b3410ea627/sw/simulator/nps
