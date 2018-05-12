@@ -1,1 +1,1 @@
-Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems, Second Edition (GNSS Technology and Applications) 2nd Edition
+- Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems, Second Edition (GNSS Technology and Applications) 2nd Edition
